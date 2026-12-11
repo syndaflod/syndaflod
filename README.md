@@ -12,6 +12,7 @@ estudante de ciência da computação, com foco em software prático, automaçã
 
 ### stack
 
+
 **linguagens**
 
 java · javascript · typescript · python
